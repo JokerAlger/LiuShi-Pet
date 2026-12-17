@@ -1,0 +1,28 @@
+攒劲阴阳柳师·桌宠版  v1.6.6
+把柳师请到你的桌面上，攒劲得很！
+
+按设备选择一个文件即可。Windows 和 Android 已经装有同一 v1.6.6 的用户无需重复下载。正式文件与之前确认的版本内容相同。
+首次手动打开时选择形象。桌面版右键、安卓版长按柳师可切换形象、播放动作和打开关于页。点肚子吃油饼，快速连点三次大笑。两种炕上形象常驻木桌，简洁版平时隐藏炕桌。
+
+Windows  ·  EXE
+需要 .NET Framework 4.8。将 EXE 放在固定位置，双击运行。支持滚轮旋转。若之前的登录自启仍指向旧文件名，请在新版右键菜单重新设置开机自启。程序没有商业代码签名。
+
+Android  ·  APK
+适用 Android 8.0 及以上。包名 com.sovane.liushi，沿用原签名。若要显示在桌面，点「开启桌面悬浮」，允许悬浮窗权限，返回后再点一次。后台显示可能受手机系统省电策略影响。
+
+macOS 和 Linux  ·  安装前
+需要与设备架构匹配的 Java 11 或更高版本，推荐带图形桌面支持的 Java 17 或 21，并安装中文字体。仅有 headless 运行时无法显示桌宠。基于 Java 的桌宠使用透明动画帧，窗口置顶与透明效果取决于系统桌面环境。JAR 已使用项目自签名密钥签署。
+
+macOS  ·  macOS ZIP
+解压后打开「攒劲阴阳柳师.app」。Intel 和 Apple Silicon 使用同一压缩包，分别安装对应架构的 Java。未使用 Apple Developer ID 签名或公证，系统可能拦截启动。
+
+Linux  ·  从以下选一种
+Debian、Ubuntu、Linux Mint 等使用 all.deb。
+Fedora、RHEL 系衍生版等使用 noarch.rpm。
+Arch Linux、Manjaro 等使用 any.pkg.tar.zst。
+以上系统包使用发行版的软件包管理器安装，在应用菜单打开「攒劲阴阳柳师」，也可运行 liushi。
+其他图形桌面发行版可使用 Linux-portable ZIP。解压后在包含 liu.jar 的目录运行 sh ./liushi 或 java -jar liu.jar。
+部分 Wayland 环境可能限制窗口移动、置顶或透明显示。
+
+反馈问卷 https://www.wenjuan.com/s/UZBZJvOMxQZ/
+软件原创部分 © 2026 Sovane 版权所有，抖音号 42859116501。形象来自抖音柳老丝，抖音号 Lxf961112。人物形象及原声等素材的权利归各自权利人。永久免费，仅供个人非商业娱乐，禁止收费转卖。
