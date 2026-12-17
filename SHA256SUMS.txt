@@ -5,3 +5,4 @@ c2694e9a4dc2c91aefcb8c01b6a8408b56e1c9a7918f82aff1066672ddc059be  LiuShi-Pet-1.6
 b5580b56b563b439a744e0fdacb8b3d8b3a88b93c5c269bbd0c0dc21448e1e37  LiuShi-Pet-1.6.6-noarch.rpm
 4000483ab3f64b7feb2cdd069bd3bbcd0fda4c413c173ca6cc0fbf0ac0459ae3  LiuShi-Pet-1.6.6-1-any.pkg.tar.zst
 f806f1377948a2960b018554b450c0b152feecbaa81a91aa60314ab5ec0ff2a9  LiuShi-Pet-1.6.6-Linux-portable.zip
+81fbff7f9d6b613343693bdd27d7ad75a0b88eb4cc16925fff4c9a626c80d91b  LiuShi-Pet-1.6.6-Win7.exe

@@ -12,7 +12,8 @@
 
 | 系统 | 下载文件 | 大小 | 使用条件 |
 | --- | --- | ---: | --- |
-| Windows | [LiuShi-Pet-1.6.6-Windows.exe](https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Windows.exe) | 21.3 MiB | 需要 .NET Framework 4.8，双击运行 |
+| Windows 7 SP1 | [LiuShi-Pet-1.6.6-Win7.exe](https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Win7.exe) | 21.3 MiB | 兼容测试版，建议 .NET Framework 4.8 |
+| 其他 Windows | [LiuShi-Pet-1.6.6-Windows.exe](https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Windows.exe) | 21.3 MiB | 需要 .NET Framework 4.8，双击运行 |
 | Android | [LiuShi-Pet-1.6.6-Android.apk](https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Android.apk) | 162.1 MiB | Android 8.0 及以上 |
 | macOS | [LiuShi-Pet-1.6.6-macOS.zip](https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-macOS.zip) | 232.6 MiB | Intel 和 Apple Silicon 共用 |
 | Debian / Ubuntu / Mint | [LiuShi-Pet-1.6.6-all.deb](https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-all.deb) | 232.2 MiB | 系统软件包管理器 |
@@ -32,6 +33,7 @@
 
 ## 第一次使用
 
+- **Windows 7 SP1** 选择 Win7.exe。此版使用软件渲染并降低刷新频率，尚未在 Win7 实机验证。运行失败时查看 %LOCALAPPDATA%\Sovane\Liushi\win7-error.log，分享前请遮盖用户名和路径。
 - **Windows** 将 EXE 保存到固定文件夹，双击运行。需要 .NET Framework 4.8。可用滚轮旋转视角，右键菜单中可选开机自启。EXE 未使用商业代码签名。
 - **Android** 安装 APK 后可先在应用内体验。需要桌面显示时，点「开启桌面悬浮」，按系统提示授权，返回应用再点一次。部分系统会限制后台运行。
 - **macOS** 安装与芯片架构匹配的 Java，解压后打开「攒劲阴阳柳师.app」。未使用 Apple Developer ID 签名或公证，系统可能阻止启动。

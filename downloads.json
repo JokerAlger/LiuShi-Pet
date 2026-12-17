@@ -13,6 +13,14 @@
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Windows.exe"
     },
     {
+      "platform": "Windows 7",
+      "asset": "LiuShi-Pet-1.6.6-Win7.exe",
+      "bytes": 22307328,
+      "sha256": "81fbff7f9d6b613343693bdd27d7ad75a0b88eb4cc16925fff4c9a626c80d91b",
+      "note": "Win7 SP1 兼容测试版，建议 .NET Framework 4.8，未在 Win7 真机验证",
+      "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Win7.exe"
+    },
+    {
       "platform": "Android",
       "asset": "LiuShi-Pet-1.6.6-Android.apk",
       "bytes": 169991894,
