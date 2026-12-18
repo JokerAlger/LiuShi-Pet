@@ -1,8 +1,8 @@
-ad8d2f03bc3ab3746b7fd6f0bb8e95b97402f53a4929d5dfaf355cdaf7f9bf86  LiuShi-Pet-1.6.6-Windows.exe
-05932bfd7d26e2e9935cad9e112a54011c01ef70a45df26bc9d21233988dc697  LiuShi-Pet-1.6.6-Android.apk
-c2694e9a4dc2c91aefcb8c01b6a8408b56e1c9a7918f82aff1066672ddc059be  LiuShi-Pet-1.6.6-macOS.zip
-1218ad88cf5641dd81767178021eca3ae3d07443c76c1be9e0fddc6a0da933d3  LiuShi-Pet-1.6.6-all.deb
-b5580b56b563b439a744e0fdacb8b3d8b3a88b93c5c269bbd0c0dc21448e1e37  LiuShi-Pet-1.6.6-noarch.rpm
-4000483ab3f64b7feb2cdd069bd3bbcd0fda4c413c173ca6cc0fbf0ac0459ae3  LiuShi-Pet-1.6.6-1-any.pkg.tar.zst
-f806f1377948a2960b018554b450c0b152feecbaa81a91aa60314ab5ec0ff2a9  LiuShi-Pet-1.6.6-Linux-portable.zip
-81fbff7f9d6b613343693bdd27d7ad75a0b88eb4cc16925fff4c9a626c80d91b  LiuShi-Pet-1.6.6-Win7.exe
+e7100f365d66c1973a141479703a394f3b0405c2a32c49932ad54dd218add462  LiuShi-Pet-1.6.6-Windows.exe
+c7adb454ce48c20cc51f750dfa54c413b34319ce91d4888148fcced4a391024f  LiuShi-Pet-1.6.6-Win7.exe
+86532a335a5e6ee0d32d936c38df29fe79382db0a2d728f1671b12d086a79c4c  LiuShi-Pet-1.6.6-Android.apk
+b9e8a140e6aea530f6d1b7e0650f52d47f00151be105aab3d6ab5a08f72f19cb  LiuShi-Pet-1.6.6-macOS.zip
+610146c80045ccf9d147912bbf973a2770edcc73874b24820fd1ec0150960280  LiuShi-Pet-1.6.6-all.deb
+db2127e1101a11dc2bb49c462b1a6b950b9c452cd1d82cc5afb49c9b1bde1905  LiuShi-Pet-1.6.6-noarch.rpm
+ed8a6943280a7ac403c371cf9dbc4a27892f73042f0a30ef38d05f5fb7b9f616  LiuShi-Pet-1.6.6-1-any.pkg.tar.zst
+9746af49bfffd0cffcef8b4cd7fd57e45eb5f5a09264fee285263ec2041563e9  LiuShi-Pet-1.6.6-Linux-portable.zip
