@@ -7,64 +7,64 @@
     {
       "platform": "Windows",
       "asset": "LiuShi-Pet-1.6.6-Windows.exe",
-      "bytes": 22305792,
-      "sha256": "ad8d2f03bc3ab3746b7fd6f0bb8e95b97402f53a4929d5dfaf355cdaf7f9bf86",
+      "bytes": 22311936,
+      "sha256": "e7100f365d66c1973a141479703a394f3b0405c2a32c49932ad54dd218add462",
       "note": "需要 .NET Framework 4.8，双击运行",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Windows.exe"
     },
     {
       "platform": "Windows 7",
       "asset": "LiuShi-Pet-1.6.6-Win7.exe",
-      "bytes": 22307328,
-      "sha256": "81fbff7f9d6b613343693bdd27d7ad75a0b88eb4cc16925fff4c9a626c80d91b",
+      "bytes": 22312960,
+      "sha256": "c7adb454ce48c20cc51f750dfa54c413b34319ce91d4888148fcced4a391024f",
       "note": "Win7 SP1 兼容测试版，建议 .NET Framework 4.8，未在 Win7 真机验证",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Win7.exe"
     },
     {
       "platform": "Android",
       "asset": "LiuShi-Pet-1.6.6-Android.apk",
-      "bytes": 169991894,
-      "sha256": "05932bfd7d26e2e9935cad9e112a54011c01ef70a45df26bc9d21233988dc697",
+      "bytes": 169995990,
+      "sha256": "86532a335a5e6ee0d32d936c38df29fe79382db0a2d728f1671b12d086a79c4c",
       "note": "Android 8.0 及以上",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Android.apk"
     },
     {
       "platform": "macOS",
       "asset": "LiuShi-Pet-1.6.6-macOS.zip",
-      "bytes": 243878336,
-      "sha256": "c2694e9a4dc2c91aefcb8c01b6a8408b56e1c9a7918f82aff1066672ddc059be",
+      "bytes": 243878916,
+      "sha256": "b9e8a140e6aea530f6d1b7e0650f52d47f00151be105aab3d6ab5a08f72f19cb",
       "note": "Intel 和 Apple Silicon 共用",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-macOS.zip"
     },
     {
       "platform": "Debian / Ubuntu / Mint",
       "asset": "LiuShi-Pet-1.6.6-all.deb",
-      "bytes": 243531466,
-      "sha256": "1218ad88cf5641dd81767178021eca3ae3d07443c76c1be9e0fddc6a0da933d3",
+      "bytes": 243531636,
+      "sha256": "610146c80045ccf9d147912bbf973a2770edcc73874b24820fd1ec0150960280",
       "note": "系统软件包管理器",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-all.deb"
     },
     {
       "platform": "Fedora / RHEL / Rocky",
       "asset": "LiuShi-Pet-1.6.6-noarch.rpm",
-      "bytes": 243491283,
-      "sha256": "b5580b56b563b439a744e0fdacb8b3d8b3a88b93c5c269bbd0c0dc21448e1e37",
+      "bytes": 243491614,
+      "sha256": "db2127e1101a11dc2bb49c462b1a6b950b9c452cd1d82cc5afb49c9b1bde1905",
       "note": "系统软件包管理器",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-noarch.rpm"
     },
     {
       "platform": "Arch / Manjaro",
       "asset": "LiuShi-Pet-1.6.6-1-any.pkg.tar.zst",
-      "bytes": 243476625,
-      "sha256": "4000483ab3f64b7feb2cdd069bd3bbcd0fda4c413c173ca6cc0fbf0ac0459ae3",
+      "bytes": 243481462,
+      "sha256": "ed8a6943280a7ac403c371cf9dbc4a27892f73042f0a30ef38d05f5fb7b9f616",
       "note": "系统软件包管理器",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-1-any.pkg.tar.zst"
     },
     {
       "platform": "其他 Linux 桌面",
       "asset": "LiuShi-Pet-1.6.6-Linux-portable.zip",
-      "bytes": 243669014,
-      "sha256": "f806f1377948a2960b018554b450c0b152feecbaa81a91aa60314ab5ec0ff2a9",
+      "bytes": 243669594,
+      "sha256": "9746af49bfffd0cffcef8b4cd7fd57e45eb5f5a09264fee285263ec2041563e9",
       "note": "解压后运行 sh ./liushi",
       "url": "https://github.com/JokerAlger/LiuShi-Pet/releases/download/v1.6.6/LiuShi-Pet-1.6.6-Linux-portable.zip"
     }
